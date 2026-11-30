@@ -10,7 +10,7 @@ Free picture books that explain everyday technology in plain words, for people w
 2. **Bramble Badger Keeps the Keys**: passwords, passkeys, and codes
 3. **Never Tell the Fox Your Code**: spotting scams
 4. **The Phone That Wouldn't Stop Buzzing**: making tech less annoying
-5. **Tilly Tortoise Finds Her Way**: getting around apps and websites
+5. **Tilly Tarsier Finds Her Way**: getting around apps and websites
 6. **Otto Otter Fixes It**: what to do when something goes wrong
 
 ### For kids
