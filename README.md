@@ -13,7 +13,7 @@ Free picture books that explain everyday technology in plain words, for people w
 5. **Tilly Tortoise Finds Her Way**: getting around apps and websites
 6. **Otto Otter Fixes It**: what to do when something goes wrong
 
-Each book ends with "grown-up notes": the exact buttons to tap.
+Each book ends with "grown-up notes": the exact buttons to tap, for iPhone and Android. Every page has a "Read to me" button that uses the device's own voice.
 
 ## Languages
 
@@ -29,4 +29,4 @@ English and Español (the Spanish translation is awaiting review by a native spe
 
 Stories and illustrations: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Free to share and translate, not to sell. See [LICENSE](LICENSE).
 
-Not affiliated with or endorsed by Apple Inc.
+Not affiliated with or endorsed by Apple, Google, or Samsung.
