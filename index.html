@@ -151,7 +151,7 @@ let TX=LANGS[LANG];
 let OS='iphone';try{const o=localStorage.getItem('ttt-os');if(o==='android'||o==='iphone')OS=o;else if(/Android/i.test(navigator.userAgent))OS='android';}catch(e){if(/Android/i.test(navigator.userAgent))OS='android';}
 /* Recorded narration. Files live at audio/<lang>/<voice>/<book>-<page>.mp3.
    List a book here only once every story page of it is recorded in that voice. */
-const NARR={en:{grandma:[],grandpa:[]},es:{grandma:[],grandpa:[]}};
+const NARR={en:{grandma:['tuppence'],grandpa:['tuppence']},es:{grandma:[],grandpa:[]}};
 const VOICES=['grandma','grandpa'];
 let VOICE='grandma';try{const v=localStorage.getItem('ttt-voice');if(VOICES.includes(v))VOICE=v;}catch(e){}
 const au=new Audio();au.preload='auto';let reading=false;
