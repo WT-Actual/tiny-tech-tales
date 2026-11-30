@@ -1,1 +1,32 @@
-# tiny-tech-tales
+# Tiny Tech Tales
+
+Free picture books that explain everyday technology in plain words, for people who would rather not think about technology at all.
+
+**Read them:** https://wt-actual.github.io/tiny-tech-tales/
+
+## The books
+
+1. **Pocket and the Secret Swipes**: iPhone basics
+2. **Bramble Badger Keeps the Keys**: passwords, passkeys, and codes
+3. **Never Tell the Fox Your Code**: spotting scams
+4. **The Phone That Wouldn't Stop Buzzing**: making tech less annoying
+5. **Tilly Tortoise Finds Her Way**: getting around apps and websites
+6. **Otto Otter Fixes It**: what to do when something goes wrong
+
+Each book ends with "grown-up notes": the exact buttons to tap.
+
+## Languages
+
+English and Español (the Spanish translation is awaiting review by a native speaker).
+
+## Safety
+
+- The site is plain pages. No accounts, forms, cookies, ads, analytics, or trackers.
+- Fonts are hosted here, so no data goes to outside services.
+- The books will never ask for money, passwords, or personal information. The only official home is the address above.
+
+## License
+
+Stories and illustrations: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Free to share and translate, not to sell. See [LICENSE](LICENSE).
+
+Not affiliated with or endorsed by Apple Inc.
