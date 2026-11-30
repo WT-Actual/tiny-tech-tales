@@ -1,4 +1,6 @@
-# Tiny Tech Tales
+# Tilly's Tech Treehouse
+
+*(Formerly called Tiny Tech Tales.)*
 
 Free picture books that explain everyday technology in plain words, for people who would rather not think about technology at all.
 
@@ -27,7 +29,7 @@ English and Español (the Spanish translation is awaiting review by a native spe
 
 ## Free forever
 
-Tiny Tech Tales is 100% free to read, for as long as it exists. No paywalls, no paid versions, no ads. If it ever needs money to keep running, that will come from optional donations, partners, or grants, and none of those will ever unlock or lock anything. See the [Free Forever Pledge](PLEDGE.md).
+Tilly's Tech Treehouse is 100% free to read, for as long as it exists. No paywalls, no paid versions, no ads. If it ever needs money to keep running, that will come from optional donations, partners, or grants, and none of those will ever unlock or lock anything. See the [Free Forever Pledge](PLEDGE.md).
 
 ## Safety
 

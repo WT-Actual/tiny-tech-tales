@@ -1,6 +1,6 @@
 # The Free Forever Pledge
 
-**Tiny Tech Tales will always be 100% free to read, for as long as it exists.**
+**Tilly's Tech Treehouse will always be 100% free to read, for as long as it exists.**
 
 That means:
 
