@@ -134,7 +134,7 @@ let LANG='en';
 try{const q=new URLSearchParams(location.search).get('lang');const st=localStorage.getItem('ttt-lang');LANG=(q&&LANGS[q])?q:(st&&LANGS[st])?st:((navigator.language||'en').slice(0,2) in LANGS?(navigator.language||'en').slice(0,2):'en');}catch(e){}
 let TX=LANGS[LANG];
 let OS='iphone';try{const o=localStorage.getItem('ttt-os');if(o==='android'||o==='iphone')OS=o;else if(/Android/i.test(navigator.userAgent))OS='android';}catch(e){if(/Android/i.test(navigator.userAgent))OS='android';}
-const TTS='speechSynthesis' in window;
+const TTS=false; // device voices sounded robotic; recorded narration coming
 function stopRead(){if(TTS){try{speechSynthesis.cancel();}catch(e){}}}
 const W=k=>(TX.w&&TX.w[k])||k;
 const BT=(b)=>TX.books[b.id]||LANGS.en.books[b.id];
