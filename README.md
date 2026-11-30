@@ -6,12 +6,18 @@ Free picture books that explain everyday technology in plain words, for people w
 
 ## The books
 
-1. **Pocket and the Secret Swipes**: iPhone basics
+1. **Pocket and the Secret Swipes**: phone basics
 2. **Bramble Badger Keeps the Keys**: passwords, passkeys, and codes
 3. **Never Tell the Fox Your Code**: spotting scams
 4. **The Phone That Wouldn't Stop Buzzing**: making tech less annoying
 5. **Tilly Tortoise Finds Her Way**: getting around apps and websites
 6. **Otto Otter Fixes It**: what to do when something goes wrong
+
+### For kids
+
+7. **Chick and the Bunny Who Wasn't**: strangers online
+8. **Chick's Treasure Box**: what to keep private
+9. **Chick and the Too-Good-To-Be-True**: spotting fakes and tricks
 
 Each book ends with "grown-up notes": the exact buttons to tap, for iPhone and Android. Every page has a "Read to me" button that uses the device's own voice.
 
