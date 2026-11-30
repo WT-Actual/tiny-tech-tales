@@ -25,6 +25,10 @@ Each book ends with "grown-up notes": the exact buttons to tap, for iPhone and A
 
 English and Español (the Spanish translation is awaiting review by a native speaker).
 
+## Free forever
+
+Tiny Tech Tales is 100% free to read, for as long as it exists. No paywalls, no paid versions, no ads. If it ever needs money to keep running, that will come from optional donations, partners, or grants, and none of those will ever unlock or lock anything.
+
 ## Safety
 
 - The site is plain pages. No accounts, forms, cookies, ads, analytics, or trackers.
