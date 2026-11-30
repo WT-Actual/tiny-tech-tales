@@ -1,6 +1,6 @@
-# Tilly's Tech Treehouse
+# Tuppence's Tech Treehouse
 
-*(Formerly called Tiny Tech Tales.)*
+*(Formerly called Tiny Tech Tales.) Your host is Tuppence the tarsier, a little old lady in a treehouse whose younger friends keep stopping by to help her with tech.*
 
 Free picture books that explain everyday technology in plain words, for people who would rather not think about technology at all.
 
@@ -12,7 +12,7 @@ Free picture books that explain everyday technology in plain words, for people w
 2. **Bramble Badger Keeps the Keys**: passwords, passkeys, and codes
 3. **Never Tell the Fox Your Code**: spotting scams
 4. **The Phone That Wouldn't Stop Buzzing**: making tech less annoying
-5. **Tilly Tarsier Finds Her Way**: getting around apps and websites
+5. **Tuppence Finds Her Way**: getting around apps and websites
 6. **Otto Otter Fixes It**: what to do when something goes wrong
 
 ### For kids
@@ -29,7 +29,7 @@ English and Español (the Spanish translation is awaiting review by a native spe
 
 ## Free forever
 
-Tilly's Tech Treehouse is 100% free to read, for as long as it exists. No paywalls, no paid versions, no ads. If it ever needs money to keep running, that will come from optional donations, partners, or grants, and none of those will ever unlock or lock anything. See the [Free Forever Pledge](PLEDGE.md).
+Tuppence's Tech Treehouse is 100% free to read, for as long as it exists. No paywalls, no paid versions, no ads. If it ever needs money to keep running, that will come from optional donations, partners, or grants, and none of those will ever unlock or lock anything. See the [Free Forever Pledge](PLEDGE.md).
 
 ## Safety
 
